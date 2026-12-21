@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_description">Reads visible inDrive ride cards and can accept intercity requests when enabled in Ride Agent.</string>
+</resources>
